@@ -1,0 +1,19 @@
+# Build artifacts
+bin/
+obj/
+
+# IDE files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Reference/internal files (not part of submission)
+Kibo-SDET-Challenge-20260224/
+CANDIDATE_SCORECARD.md
+CANDIDATE_COMPARISON_MATRIX.md
+ERIC_SYED_SCORECARD.md
+ERIC_SYED_INTERVIEW_GUIDE.md
+KAREEM_MAIZE_INTERVIEW_GUIDE.md
+NAGA_PAVAN_SCORECARD.md
+.claude/
